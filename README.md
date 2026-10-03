@@ -22,19 +22,20 @@ I care about clean architecture, design patterns, developer education, and shipp
 
 ### Projects
 
-- **[Hermes IDE - AI Powered Shell](https://hermes-ide.com)** - Hermes wraps your existing shell — zsh, bash, fish — and adds ghost-text completions, autonomous task execution, full git management, project-wide search, and a built-in process manager. 100% free.
+- **[Hermes IDE](https://hermes-ide.com)** ([GitHub](https://github.com/hermes-hq/hermes-ide)) - One console for every coding agent. Claude Code, Codex, Copilot, OpenCode, Antigravity or any command you add run in their own terminal, each task on its own branch, with one inbox for the agents waiting on you. Free.
+- **[Hodios](https://github.com/hermes-hq/hodios)** - An open-source library of 2,500+ expert prompts, personas and workflows for every AI tool, from code review to everyday life. One line to install in Claude Code, Codex, Cursor, Copilot or Gemini CLI. CC0, free forever. [Browse it](https://hermes-ide.com/prompts).
 - **[Neural Playground](https://neural-playground.eu/)** - Learn AI through play. An interactive platform for understanding artificial intelligence concepts hands-on.
 - **[php-design-patterns](https://github.com/gabrielanhaia/php-design-patterns)** - Step-by-step Design Patterns in PHP 8+ with articles and examples (300+ stars).
 - **[laravel-circuit-breaker](https://github.com/gabrielanhaia/laravel-circuit-breaker)** - Circuit Breaker implementation for Laravel projects.
 - **[php-circuit-breaker](https://github.com/gabrielanhaia/php-circuit-breaker)** - Framework-agnostic Circuit Breaker for PHP.
 
-Plus [60+ more repositories](https://github.com/gabrielanhaia?tab=repositories) covering PHP, Go, JavaScript, and more.
+Plus [70+ more repositories](https://github.com/gabrielanhaia?tab=repositories) covering PHP, Go, JavaScript, and more.
 
 ---
 
 ### What I'm into lately
 
-- Building AI-powered tools and exploring LLM integrations
+- Building tools for coding agents ([Hermes IDE](https://hermes-ide.com)) and open prompt libraries ([Hodios](https://github.com/hermes-hq/hodios))
 - Writing about software architecture and backend engineering
 - Open-source development and developer education
 - Go, PHP, distributed systems, and clean code
